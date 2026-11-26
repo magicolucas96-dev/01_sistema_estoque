@@ -1,0 +1,23 @@
+{
+  "name": "sistema-estoque-aula04-complementar",
+  "version": "0.4.1",
+  "private": true,
+  "description": "Autenticação MySQL com níveis de usuário e identificação de sessão Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.9",
+    "bootstrap-icons": "^1.13.2",
+    "dotenv": "^17.2.0",
+    "mysql2": "^3.15.0"
+  },
+  "devDependencies": {
+    "electron": "^39.8.10"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

@@ -1,0 +1,21 @@
+# Dependênicas do Node.js
+node_modules/
+# variáveis de ambiente e credenciaias
+# .env
+# .env.*
+# !.env.exemple
+
+#Arquvios de log
+*.log
+# pastas de compilação
+dist/
+out/
+build/
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+
+.env
+*.log
+.DS_Store
