@@ -12,9 +12,8 @@
 
   <title>Meu Perfil — Sistema de Estoque</title>
 
-  <link rel="stylesheet"
-        href="node_modules/bootstrap/dist/css/bootstrap.min.css">
-
+  <link rel="stylesheet"href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="node_modules/bootstrap-icons/font/bootstrap-icons.css">
   <link rel="stylesheet" href="css/estilo.css">
 
   <script src="js/sessao.js" defer></script>
@@ -27,37 +26,35 @@
     <aside class="menu-lateral">
       <div class="marca">📦 Estoque DEV</div>
 
-      <nav aria-label="Menu principal">
-        <a class="menu-link" href="sistema.html">
-          🏠 Início
-        </a>
-        <a class="menu-link" href="produtos.html">
-          📦 Produtos
-        </a>
-        <a class="menu-link"
-           href="categorias.html"
-           data-admin-somente>
-          🏷️ Categorias
-        </a>
-        <a class="menu-link" href="movimentacoes.html">
-          🔄 Movimentações
-        </a>
-        <a class="menu-link"
-           href="relatorios.html"
-           data-admin-somente>
-          📊 Relatórios
-        </a>
-        <a class="menu-link"
-           href="usuarios.html"
-           data-admin-somente>
-          👥 Usuários
-        </a>
-        <a class="menu-link ativo"
-           href="perfil.html"
-           aria-current="page">
-          👤 Meu Perfil
-        </a>
-      </nav>
+      <nav aria-label="Páginas do sistema">
+  <a class="menu-link" href="sistema.html" aria-current="page">
+    <i class="bi bi-house-door" aria-hidden="true"></i> Início
+  </a>
+
+  <a class="menu-link" href="produtos.html">
+    <i class="bi bi-box-seam" aria-hidden="true"></i> Produtos
+  </a>
+
+  <a class="menu-link" href="categorias.html">
+    <i class="bi bi-tags" aria-hidden="true"></i> Categorias
+  </a>
+
+  <a class="menu-link" href="movimentacoes.html">
+    <i class="bi bi-arrow-left-right" aria-hidden="true"></i> Movimentações
+  </a>
+
+  <a class="menu-link" href="relatorios.html" data-admin-somente>
+    <i class="bi bi-bar-chart-line" aria-hidden="true"></i> Relatórios
+  </a>
+
+  <a class="menu-link" href="usuarios.html" data-admin>
+    <i class="bi bi-people" aria-hidden="true"></i> Usuários
+  </a>
+
+  <a class="menu-link ativo" href="perfil.html">
+    <i class="bi bi-person-circle" aria-hidden="true"></i> Meu Perfil
+  </a>
+</nav>
     </aside>
 
     <div class="area-principal">
