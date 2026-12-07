@@ -100,4 +100,3 @@ $('#btnLimparFiltros').addEventListener('click', async () => {
 });
 $('#btnAtualizar').addEventListener('click', atualizarTudo);
 atualizarTudo();
-

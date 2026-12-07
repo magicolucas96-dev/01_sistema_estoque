@@ -45,20 +45,74 @@ function validarMovimentacao(obj) {
     observacao: observacao || null };
 }
 function tratarErro(erro) {
-  console.error('[MOVIMENTACOES]', erro.code || erro.message);
+
+  console.error('================================');
+  console.error('[ERRO DE MOVIMENTACOES]');
+  console.error('Código:', erro.code);
+  console.error('Mensagem:', erro.message);
+  console.error('Stack:', erro.stack);
+  console.error('================================');
+
   const mensagens = {
-    ORIGEM_INVALIDA: 'Origem não autorizada.',
-    PAGINA_INVALIDA: 'Esta página não pode executar essa operação.',
-    LOGIN_NECESSARIO: 'Faça login novamente.',
-    ACESSO_NEGADO: 'Usuário inativo ou não autorizado.',
-    DADOS_INVALIDOS: 'Revise produto, tipo, quantidade e observação.',
-    PERIODO_INVALIDO: 'A data inicial deve ser anterior ou igual à final.',
-    PRODUTO_NAO_ENCONTRADO: 'Produto não encontrado.',
-    ESTOQUE_INSUFICIENTE: 'Estoque insuficiente para a saída solicitada.',
-    ESTOQUE_INVALIDO: 'Saldo de estoque inválido ou fora do limite.',
-    ER_NO_REFERENCED_ROW_2: 'Produto ou usuário não encontrado.'
+
+    ORIGEM_INVALIDA:
+      'Origem não autorizada.',
+
+    PAGINA_INVALIDA:
+      'Esta página não pode executar essa operação.',
+
+    LOGIN_NECESSARIO:
+      'Faça login novamente.',
+
+    ACESSO_NEGADO:
+      'Usuário inativo ou não autorizado.',
+
+    DADOS_INVALIDOS:
+      'Revise produto, tipo, quantidade e observação.',
+
+    PERIODO_INVALIDO:
+      'A data inicial deve ser anterior ou igual à final.',
+
+    PRODUTO_NAO_ENCONTRADO:
+      'Produto não encontrado.',
+
+    ESTOQUE_INSUFICIENTE:
+      'Estoque insuficiente para a saída solicitada.',
+
+    ESTOQUE_INVALIDO:
+      'Saldo de estoque inválido ou fora do limite.',
+
+    ER_NO_REFERENCED_ROW_2:
+      'Produto ou usuário não encontrado.',
+
+    ER_BAD_FIELD_ERROR:
+      'Erro na estrutura das colunas do banco de dados.',
+
+    ER_NO_SUCH_TABLE:
+      'Tabela não encontrada no banco de dados.',
+
+    ER_ACCESS_DENIED_ERROR:
+      'Acesso negado ao banco de dados.',
+
+    ER_TABLEACCESS_DENIED_ERROR:
+      'Usuário MySQL sem permissão de acesso à tabela.',
+
+    ER_DBACCESS_DENIED_ERROR:
+      'Usuário sem permissão de acesso ao banco.',
+
+    ECONNREFUSED:
+      'Não foi possível conectar ao MySQL.'
+
   };
-  return { ok: false, mensagem: mensagens[erro.code] || mensagens[erro.message] || 'Operação indisponível.' };
+
+  return {
+    ok: false,
+    mensagem:
+      mensagens[erro.code] ||
+      mensagens[erro.message] ||
+      'Operação indisponível. Consulte o terminal.'
+  };
+
 }
 function registrarMovimentacoesHandlers(obterJanela) {
   async function autorizar(evento) {
